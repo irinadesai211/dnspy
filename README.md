@@ -123,3 +123,4 @@ It reads managed metadata. For C++/CLI or native code, only the managed portions
 Dnspy is an open-source project maintained by the dnSpy contributors. .NET, Windows, and related marks belong to Microsoft. Dnspy is not affiliated with or endorsed by Microsoft.
 
 <!-- m:175927aca9 -->
+
